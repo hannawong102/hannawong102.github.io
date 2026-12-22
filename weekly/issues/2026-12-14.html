@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="一分鐘看懂本週市場，以及它和你的存款、供樓、投資有甚麼關係。">
+<meta name="description" content="加息落地，多供也多收。 一分鐘看懂本週市場，以及它和你的存款、供樓、投資有甚麼關係。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Hanna 每週市場筆記｜第 1 期">
 <meta property="og:description" content="一分鐘看懂本週市場，以及它和你的存款、供樓、投資有甚麼關係。">
@@ -186,6 +186,51 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .fine strong{color:var(--ink)}
 .fine a{color:var(--muted)}
 .src{margin:0;padding-left:1.1em}
+
+
+/* added in 第 2 期: one-line summaries, calculator, VIX chart, weekly bars, last-week gauge marker */
+.tldr{margin:0 0 12px;background:var(--accent-soft);border-left:4px solid var(--apricot);border-radius:10px;padding:9px 13px;font-weight:700;font-size:15.5px;line-height:1.55;color:var(--ink)}
+.tldr span{display:block;font-size:11px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:1px}
+.mood .tldr{background:var(--paper);border-left-color:var(--warn)} .mood .tldr span{color:var(--warn)}
+.view .tldr{background:var(--paper)} .thermo-head .tldr{margin:10px 0 8px;background:var(--paper)}
+.legend .ghost{border:2px dashed var(--grey);background:transparent!important}
+.gauge .prev{fill:var(--paper);stroke:var(--grey-dk);stroke-width:2;stroke-dasharray:2.4 1.8;opacity:.75}
+.wd{font-size:11.5px;color:var(--muted);white-space:nowrap} .wd.worse{color:var(--warn)} .wd.better{color:var(--ok)}
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 16px}
+.calc h2{font-family:var(--serif);font-size:20px;margin:0}
+.calc .sub{margin:4px 0 12px;color:var(--muted);font-size:14px}
+.calc .amt{display:grid;gap:8px;margin-bottom:12px}
+.calc label{font-size:12.5px;color:var(--muted);font-weight:700}
+.calc input{font:700 26px var(--mono);color:var(--ink);background:var(--grey-soft);border:2px solid var(--line);border-radius:12px;padding:8px 12px;width:100%}
+.calc input:focus{outline:none;border-color:var(--apricot)}
+.calc .quick{display:flex;gap:6px;flex-wrap:wrap}
+.calc .quick button{font:600 14px var(--sans);padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;min-height:36px}
+.calc .quick button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.calc .res{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.calc .res li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--grey-soft)}
+.calc .res li.hl{background:var(--accent-soft)}
+.calc .res .k{font-size:14.5px;font-weight:700;line-height:1.35}
+.calc .res small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.calc .res .v{font:700 20px var(--mono);white-space:nowrap}
+.calc .v.up,.calc .v.ok{color:var(--ok)} .calc .v.dn{color:var(--bad)}
+.calc .cap{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.mood figure{grid-column:1 / -1;margin:4px 0 0;background:var(--paper);border-radius:14px;padding:12px 12px 8px}
+.mood figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;font-size:14px;margin-bottom:6px}
+.mood figcaption span{color:var(--muted);font-size:12.5px}
+.vix svg{display:block;width:100%;height:auto;font-family:var(--sans)}
+.vix .band-t{fill:var(--warn-soft)} .vix .band-c{fill:var(--ok-soft)}
+.vix .bl{font-size:10.5px;fill:var(--muted)} .vix .ax{font-size:10px;fill:var(--muted)}
+.vix .mid{stroke:var(--grey);stroke-dasharray:3 3;stroke-width:1}
+.vix .ar{fill:var(--warn);opacity:.1}
+.vix .ln{fill:none;stroke:var(--warn);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.vix circle{fill:var(--paper);stroke:var(--warn);stroke-width:2}
+.vix circle.hi{fill:var(--bad);stroke:var(--bad)} .vix circle.lo{fill:var(--ok);stroke:var(--ok)}
+.vix .vl{font-size:12px;font-weight:700;fill:var(--ink);font-family:var(--mono)} .vix .vl.hi{fill:var(--bad)} .vix .vl.lo{fill:var(--ok)}
+.vix .note{font-size:10.5px;fill:var(--muted)} .vix .tk{font-size:11px;fill:var(--muted)} .vix .tk.b{fill:var(--ink);font-weight:700}
+.wk ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.wk li{display:grid;grid-template-columns:5.6em minmax(0,1fr) 4.2em;align-items:center;gap:8px;font-size:13.5px}
+.wk .bar{height:10px;border-radius:5px;width:var(--w);min-width:6px} .wk .bar.up{background:var(--ok)} .wk .bar.dn{background:var(--bad)}
+.wk .v{font-family:var(--mono);font-weight:700;text-align:right} .wk .v.up{color:var(--ok)} .wk .v.dn{color:var(--bad)}
 
 /* scroll reveal: only armed by script, so the page reads fine without it */
 .js-anim .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
@@ -433,6 +478,12 @@ const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-mo
     });
     const g = document.createElementNS(ns,"g"); g.setAttribute("class","needle");
     g.innerHTML = '<path d="M60 60 L57 58 L60 22 L63 58 Z" fill="var(--grey-dk)"/>';
+    const pv = svg.parentNode.getAttribute("data-prev");
+    if (pv !== null) {
+      const q = P(90 - parseFloat(pv)), m = document.createElementNS(ns,"circle");
+      m.setAttribute("cx",q[0].toFixed(2)); m.setAttribute("cy",q[1].toFixed(2)); m.setAttribute("r","5.2"); m.setAttribute("class","prev");
+      svg.appendChild(m);
+    }
     svg.appendChild(g);
     const hub = document.createElementNS(ns,"circle");
     hub.setAttribute("cx","60"); hub.setAttribute("cy","60"); hub.setAttribute("r","5"); hub.setAttribute("fill","var(--accent)");
